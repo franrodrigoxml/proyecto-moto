@@ -4,6 +4,7 @@ Juego paraguayo de mundo abierto, gratis. Empiezas con una moto que no arranca, 
 
 - Página del juego: https://proyectomoto.pages.dev
 - Descarga para Windows: [ProyectoMoto.exe](https://github.com/franrodrigoxml/proyecto-moto/releases/latest/download/ProyectoMoto.exe)
+- Descarga para Android: [ProyectoMoto.apk](https://github.com/franrodrigoxml/proyecto-moto/releases/latest/download/ProyectoMoto.apk)
 - ¿Encontraste un error? Avísanos en https://proyectomoto.pages.dev/#errores
 
 Es una versión de prueba. Las motos, los comercios y los personajes son inventados.
